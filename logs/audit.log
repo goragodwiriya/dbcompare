@@ -1,0 +1,10 @@
+[2026-07-10 08:28:59] user=admin ip=::1 action=logout database=- status=success detail=ผู้ใช้ 'admin' ออกจากระบบ
+[2026-07-10 08:29:06] user=root ip=::1 action=login database=- status=success detail=DB user 'root' เข้าสู่ระบบสำเร็จ
+[2026-07-10 08:38:22] user=root ip=::1 action=logout database=- status=success detail=ผู้ใช้ 'root' ออกจากระบบ
+[2026-07-10 08:38:51] user=root ip=::1 action=login database=- status=success detail=DB user 'root' เข้าสู่ระบบสำเร็จ
+[2026-07-10 08:41:41] user=root ip=::1 action=logout database=- status=success detail=ผู้ใช้ 'root' ออกจากระบบ
+[2026-07-10 08:42:15] user=root ip=::1 action=login database=- status=success detail=DB user 'root' เข้าสู่ระบบสำเร็จ
+[2026-07-10 08:43:26] user=root ip=::1 action=logout database=- status=success detail=ผู้ใช้ 'root' ออกจากระบบ
+[2026-07-10 08:43:31] user=root ip=::1 action=login database=- status=success detail=DB user 'root' เข้าสู่ระบบสำเร็จ
+[2026-07-10 08:45:01] user=root ip=::1 action=login database=- status=success detail=DB user 'root' เข้าสู่ระบบสำเร็จ
+[2026-07-10 08:47:41] user=root ip=::1 action=login database=- status=success detail=DB user 'root' เข้าสู่ระบบสำเร็จ
